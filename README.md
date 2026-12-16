@@ -1,7 +1,9 @@
 # Alan Childebaev
 
-I work in IT support on an insurance company project in Bishkek. Day to day it's Active Directory, mail, file shares, printers, user PCs and the network.
+IT Support Engineer. At work I handle Active Directory, user accounts and access, mail and the office network.
 
-At home I have a Debian lab where I mess around with Linux and Docker. Slowly moving towards cybersecurity.
+I also work with Linux and Docker. On a team project I set up Docker Compose for dev and prod, configured Celery and worked through Git with pull requests and code review.
+
+I have a home lab on virtual machines where I keep learning and test things before doing them for real.
 
 childebaevalan@gmail.com
